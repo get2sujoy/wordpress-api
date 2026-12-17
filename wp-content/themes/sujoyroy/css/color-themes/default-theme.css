@@ -1,0 +1,232 @@
+@charset "utf-8";
+/* CSS Document */
+
+a,
+.theme_color,
+.btn-style-three,
+.main-header .info-box .icon-box,
+.list-style-two li .icon,
+.main-menu .navigation > li:hover > a,
+.main-menu .navigation > li.current > a,
+.updated-donation-section h2 span,
+.list-style-one li:before,
+.list-style-two li a:hover,
+.causes-block .inner-box h3 a:hover,
+.main-menu .navigation > li > ul > li:hover > a,
+.service-block .inner-box:hover .icon-box,
+.service-block .inner-box:hover h4 a,
+.main-footer .news-widget .post .text a:hover,
+.event-block .inner-box .upper-box .date-outer .month,
+.event-block .inner-box .post-meta li a .icon,
+.event-block .inner-box .upper-box h3 a:hover,
+.news-block .inner-box .lower-content h3 a:hover,
+.news-block .inner-box .lower-content .post-meta li a .icon,
+.news-block-two .inner-box .content .date-outer .date,
+.news-block-two .inner-box .content .post-meta li a .icon,
+.main-footer .footer-bottom .footer-nav li a:hover,
+.header-top-two .top-left .links li .icon,
+.header-top-two .top-left .links li a:hover,
+.header-top-two .top-right ul li a:hover,
+.header-top-two .top-right ul li a:hover,
+.we-are-block .inner-box h3 a:hover,
+.we-are-block .inner-box .read-more,
+.service-block-two .inner-box .icon-box,
+.service-block-two .inner-box:hover h4 a,
+.form-group .ui-button .ui-icon:before,
+.make-donate-form .radio-box input:checked + label,
+.donates .donate-item .donate-header .donated-percentage,
+.gallery-block .inner-box .image .overlay-box .search-icon,
+.gallery-block .inner-box .image .overlay-box .arrow,
+.call-to-action-section-three .title,
+.footer-list li a:before,
+.footer-list li a:hover,
+.shop-list li a,
+.error-section h2 span,
+.testimonial-block .inner-box .lower-box .rating .fa,
+.news-block-three .inner-box .lower-content .posted li .icon,
+.news-block-three .inner-box .lower-content h3 a:hover,
+.main-slider-three .content-column .play-btn,
+.main-slider-three .content-column .title,
+.goal-block .inner-box .icon-box,
+.fact-counter .column .inner .icon,
+.fact-counter .column .inner .counter-title,
+.event-block-two .info li i,
+.event-block-two h4 a:hover,
+.event-block-two .date,
+.event-block-two .date strong,
+.footer-bottom-two.style-two .copyright a,
+.page-title .bread-crumb li,
+.page-title .bread-crumb li .icon,
+.page-title .bread-crumb li a:hover,
+.news-block-five .inner-box .lower-content h3 a:hover,
+.testimonial-block-two .inner-box .author-info .designation,
+.default-form .form-group .select-box .check-icon,
+.mobile-menu .navigation li:hover > a, .mobile-menu .navigation li.current > a,
+.testimonial-block-two .inner-box:hover .author-info .info-inner .quote-icon,
+.gallery-section .filters .filter.active, .gallery-section .filters .filter:hover,
+.coming-soon .emailed-form .form-group input[type="submit"],
+.coming-soon .emailed-form button,
+.categories-blog ul li.active a, .categories-blog ul li a:hover,
+.sidebar .popular-posts .post a:hover,
+.sidebar .popular-posts .post-info:before,
+.help-widget .list li .icon,
+.checkout-page .default-links li a,
+.contact-info-section .title-box .title,
+.contact-info-section .title-box .text a,
+.contact-info-section .info-column .icon-box,
+.upcoming-events .event-info .info-inner h3 a:hover,
+.upcoming-events .event-info .info-inner ul li .icon,
+.event-single .inner-box .lower-content .post-info li .icon,
+.event-single .inner-box .lower-content .post-info li.social a,
+.product-details .basic-details .details-header .rating span,
+.shop-page .prod-tabs .reviews-container .rev-header .rating,
+.shop-page .prod-tabs .add-review .rating .rate-box:hover,
+.shop-page .prod-tabs .add-review .rating .rate-box:focus,
+.shop-page .prod-tabs .add-review .rating .rate-box:active,
+.news-detail .post-share-options .social-box li a:hover,
+.sidebar-page-container .comments-area .comment .comment-reply,
+.updated-welcome-section .content-column .fact-counter .inner-column .inner .icon-box,
+.main-menu .navigation > li > ul > li > ul > li:hover > a{
+	color:var(--pg-color);
+}
+
+.main-menu .navigation > li > ul > li > ul > li:hover > a::before,
+.main-menu .navigation > li > ul > li:hover > a::before{
+	text-shadow:8px 0 #f3501d, -8px 0 var(--pg-color);
+}
+
+.news-block-five .inner-box .image:before{
+	background: -webkit-linear-gradient(left, rgba(255,255,255,0) 0%, rgba(243, 80, 29, .6) 100%);
+    background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(243, 80, 29, .6) 100%);
+}
+
+/* Background Color */
+
+.btn-style-one,
+.btn-style-two,
+.btn-style-four,
+.header-top:before,
+.btn-style-three:before,
+.main-slider h1 span,
+.call-to-action-section,
+.scroll-to-top:hover,
+.footer-bottom-two,
+.cart-table .cart-header,
+.main-slider .owl-dots .owl-dot.active,
+.main-slider .owl-dots .owl-dot:hover,
+.video-box .overlay-box span,
+.causes-block .inner-box .image,
+.causes-block .inner-box .image .ribbon,
+.event-block .inner-box .post-meta:before,
+.event-block .inner-box .post-meta:after,
+.news-block .inner-box .image,
+.main-footer .logo-widget .social-box li a:hover,
+.main-footer .footer-widget h2:before,
+.main-footer .footer-widget h2:after,
+.main-footer .info-widget .emailed-form button,
+.header-top-two .language .dropdown-menu > li > a:hover,
+.main-footer .info-widget .emailed-form .form-group input[type="submit"],
+.ui-state-active, .ui-widget-content .ui-state-active,
+.make-donate-form .radio-box input:checked + label:before,
+.gallery-block .inner-box .image .overlay-box .search-icon:hover,
+.news-block-three .inner-box .image-box,
+.event-block-two .inner-box:hover .date,
+.accordion-box .block .icon-outer .icon,
+.news-block-three .inner-box .image-box .post-meta li a:hover,
+.testimonial-section .owl-dots .owl-dot.active,
+.testimonial-section .owl-dots .owl-dot:hover,
+.newsletter-section .inner-container,
+.subscribe-form button:hover,
+.styled-pagination li.prev a,
+.styled-pagination li.next a,
+.sidebar .search-box .form-group button,
+.sidebar-title h2:before,
+.checkout-btn,
+.main-footer .upper-section .info-block .block-inner,
+.event-single .inner-box .image .post-date,
+.styled-pagination li.active a, .styled-pagination li:hover a,
+.upcoming-events .event-info .info-inner .post-date,
+.causes-single .inner-box .donates .donate-percentage .donate-bar .bar-inner .bar,
+.default-form .select-amount .select-box input[type="radio"]:checked+label,
+.team-section .owl-dots .owl-dot.active, .team-section .owl-dots .owl-dot:hover,
+.news-detail .inner-box .image .post-date,
+.news-detail .inner-box .lower-content blockquote,
+.news-detail .post-share-options .tags a:hover,
+.causes-block .inner-box .lower-content .donate-percentage .donate-bar .bar-inner .bar:before,
+.causes-block .inner-box .lower-content .donate-percentage .donate-bar .bar-inner .bar,
+.updated-welcome-section .content-column .fact-counter .inner-column .inner:hover .icon-box{
+	background-color:var(--pg-color);
+}
+
+.video-box .ripple,
+.video-box .ripple:before,
+.video-box .ripple:after,
+.main-slider-three .content-column .play-btn.ripple,
+.main-slider-three .content-column .play-btn .ripple:before,
+.main-slider-three .content-column .play-btn .ripple:after{
+	-webkit-box-shadow: 0 0 0 0 rgba(243, 80, 29, 0.60);
+    -moz-box-shadow: 0 0 0 0 rgba(243, 80, 29, 0.60);
+    -ms-box-shadow: 0 0 0 0 rgba(243, 80, 29, 0.60);
+    -o-box-shadow: 0 0 0 0 rgba(243, 80, 29, 0.60);
+    box-shadow: 0 0 0 0 rgba(243, 80, 29, 0.60);
+}
+
+.gallery-block .inner-box .image .overlay-box:before{
+	background-image: -ms-linear-gradient(top, rgba(255,255,255,0) 0%, #f3501d 100%);
+	background-image: -moz-linear-gradient(top, rgba(255,255,255,0) 0%, #f3501d 100%);
+	background-image: -o-linear-gradient(top, rgba(255,255,255,0) 0%, #f3501d 100%);
+	background-image: -webkit-gradient(linear, left top, left bottom, color-stop(0, rgba(255,255,255,0)), color-stop(100, #f3501d));
+	background-image: -webkit-linear-gradient(top, rgba(255,255,255,0) 0%, #f3501d 100%);
+	background-image: linear-gradient(to bottom, rgba(255,255,255,0) 0%, #f3501d 100%);
+}
+
+/*Border Color*/
+
+.btn-style-three,
+.page-title h1,
+.event-block-two .date,
+.causes-block .inner-box .lower-content .donate-percentage .donate-bar .bar-inner .bar:before,
+.updated-welcome-section .content-column .fact-counter .inner-column .inner .icon-box,
+.main-header .info-box .icon-box:before,
+.header-top-two .language .dropdown-menu,
+.ui-state-active, .ui-widget-content .ui-state-active,
+.make-donate-form .radio-box input:checked + label:before,
+.gallery-section .filters .filter.active, .gallery-section .filters .filter:hover,
+.main-footer .info-widget .emailed-form .form-group input[type="text"]:focus,
+.main-footer .info-widget .emailed-form .form-group input[type="tel"]:focus,
+.main-footer .info-widget .emailed-form .form-group input[type="email"]:focus,
+.main-footer .info-widget .emailed-form .form-group textarea:focus,
+.default-form input[type="text"]:focus,
+.default-form input[type="email"]:focus,
+.default-form input[type="password"]:focus,
+.default-form select:focus,
+.default-form textarea:focus,
+.styled-pagination li.prev a,
+.styled-pagination li.next a,
+.single-product-item .img-holder,
+.news-detail .post-share-options .tags a:hover,
+.cart-section .apply-coupon .form-group input[type="text"],
+.sidebar-page-container .comments-area .comment-box:hover,
+.shop-form input:focus, .shop-form select:focus, .shop-form textarea:focus,
+.styled-form input:focus, .styled-form select:focus, .styled-form textarea:focus,
+.causes-single .inner-box .donates .donate-percentage .donate-bar .bar-inner .bar:before,
+.styled-pagination li.active a, .styled-pagination li:hover a,
+.contact-form .form-group input[type="text"]:focus,
+.contact-form .form-group input[type="tel"]:focus,
+.contact-form .form-group input[type="email"]:focus,
+.contact-form .form-group textarea:focus,
+.default-form .select-amount .select-box input[type="radio"]:checked+label{
+	border-color:var(--pg-color);
+}
+
+/*RGBA Color Dark*/
+.news-block-three .inner-box .image-box .post-meta li a,
+.team-block-two .inner-box .image .overlay-box-two,
+.news-block-two .inner-box .image-layer:before{
+	background-color:rgba(199, 71, 86, 0.90);
+}
+
+
+@media only screen and (max-width: 767px){
+	
+}
